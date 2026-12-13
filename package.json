@@ -1,0 +1,25 @@
+{
+  "name": "coutreis",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohamadkhaledramadan78-dotcom/aa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mohamadkhaledramadan78-dotcom/aa/issues"
+  },
+  "homepage": "https://github.com/mohamadkhaledramadan78-dotcom/aa#readme",
+  "dependencies": {
+    "experss": "^0.0.1-security"
+  }
+}
